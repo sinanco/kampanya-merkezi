@@ -20,7 +20,7 @@ GUARANTEED_CAMPAIGNS = [
         "minSpend": "4 x 1.000 TL",
         "date": "Aktif Kampanya",
         "color": "#EC4899",
-        "isFeatured": true_val := True,
+        "isFeatured": True,
         "howToJoin": "Bankkart Mobil uygulamasından, bankkart.com.tr'den veya AKARYAKIT yazıp 4757'ye SMS göndererek katılabilirsiniz.",
         "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/akaryakit"
     },
