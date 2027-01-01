@@ -355,16 +355,16 @@
     "bank": "Bankkart",
     "bankFullName": "Bankkart (Ziraat)",
     "category": "Akaryakıt",
-    "brand": "Shell",
-    "title": "Shell'de 550 TL Jest Lira Son 11 Saat Akaryakıt Shell'de 550 TL Jest Lira",
-    "desc": "Shell'de 550 TL Jest Lira Son 11 Saat Akaryakıt Shell'de 550 TL Jest Lira. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
+    "brand": "Anlaşmalı Akaryakıt İşyerleri",
+    "title": "M Oil'de 550 TL Jest Lira Son Gün 15.2.2027 Akaryakıt M Oil'de 550 TL Jest Lira",
+    "desc": "M Oil'de 550 TL Jest Lira Son Gün 15.2.2027 Akaryakıt M Oil'de 550 TL Jest Lira. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
     "reward": "550 TL Puan",
     "minSpend": "Koşullarda Belirtilmiştir",
-    "date": "Güncel (31.12.2026)",
+    "date": "Güncel (01.01.2027)",
     "color": "#EC4899",
     "isFeatured": false,
     "howToJoin": "Bankkart Mobil uygulamasından, bankkart.com.tr'den veya SMS ile katılım sağlayabilirsiniz.",
-    "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/akaryakit/shellde-550-tl-jest-lira",
+    "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/akaryakit/m-oilde-550-tl-jest-lira",
     "id": 23
   },
   {
@@ -372,11 +372,11 @@
     "bankFullName": "Bankkart (Ziraat)",
     "category": "Akaryakıt",
     "brand": "Anlaşmalı Akaryakıt İşyerleri",
-    "title": "Elektrikli Şarj İstasyonlarında 750 TL Jest Lira Son 11 Saat Akaryakıt Elektrikli Şarj İstasyonlarında 750 TL Jest ",
-    "desc": "Elektrikli Şarj İstasyonlarında 750 TL Jest Lira Son 11 Saat Akaryakıt Elektrikli Şarj İstasyonlarında 750 TL Jest Lira. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
+    "title": "Elektrikli Şarj İstasyonlarında 750 TL Jest Lira Son Gün 31.1.2027 Akaryakıt Elektrikli Şarj İstasyonlarında 750 TL",
+    "desc": "Elektrikli Şarj İstasyonlarında 750 TL Jest Lira Son Gün 31.1.2027 Akaryakıt Elektrikli Şarj İstasyonlarında 750 TL Jest Lira. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
     "reward": "750 TL Puan",
     "minSpend": "Koşullarda Belirtilmiştir",
-    "date": "Güncel (31.12.2026)",
+    "date": "Güncel (01.01.2027)",
     "color": "#EC4899",
     "isFeatured": true,
     "howToJoin": "Bankkart Mobil uygulamasından, bankkart.com.tr'den veya SMS ile katılım sağlayabilirsiniz.",
@@ -386,34 +386,18 @@
   {
     "bank": "Bankkart",
     "bankFullName": "Bankkart (Ziraat)",
-    "category": "E-Ticaret",
-    "brand": "Anlaşmalı E-Ticaret İşyerleri",
-    "title": "TKPAY'de Cüzdan Yüklemenize 1.250 TL Jest Lira ve 1.250 TL TK Para Son 11 Saat Diğer TKPAY Cüzdan Yüklemenize 1.250",
-    "desc": "TKPAY'de Cüzdan Yüklemenize 1.250 TL Jest Lira ve 1.250 TL TK Para Son 11 Saat Diğer TKPAY Cüzdan Yüklemenize 1.250 TL Jest Lira ve 1.250 TL TK Para. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
-    "reward": "1.250 TL Puan",
+    "category": "Akaryakıt",
+    "brand": "TotalEnergies",
+    "title": "TotalEnergies'de 550 TL Jest Lira Son Gün 15.2.2027 Akaryakıt TotalEnergies'de 500 TL Jest Lira",
+    "desc": "TotalEnergies'de 550 TL Jest Lira Son Gün 15.2.2027 Akaryakıt TotalEnergies'de 500 TL Jest Lira. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
+    "reward": "550 TL Puan",
     "minSpend": "Koşullarda Belirtilmiştir",
-    "date": "Güncel (31.12.2026)",
+    "date": "Güncel (01.01.2027)",
     "color": "#EC4899",
     "isFeatured": false,
     "howToJoin": "Bankkart Mobil uygulamasından, bankkart.com.tr'den veya SMS ile katılım sağlayabilirsiniz.",
-    "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/e-ticaret/tkpayde-cuzdan-yuklemenize-1250-tl-jest-lira-ve-1250-tl-tk-para",
+    "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/akaryakit/totalenergiesde-550-tl-jest-lira",
     "id": 25
-  },
-  {
-    "bank": "Bankkart",
-    "bankFullName": "Bankkart (Ziraat)",
-    "category": "E-Ticaret",
-    "brand": "Anlaşmalı E-Ticaret İşyerleri",
-    "title": "Mastercard Logolu Bankkart'ınızla Google Play'de %50 İndirim Son 11 Saat Diğer Mastercard Logolu Bankkart'ınızla Go",
-    "desc": "Mastercard Logolu Bankkart'ınızla Google Play'de %50 İndirim Son 11 Saat Diğer Mastercard Logolu Bankkart'ınızla Google Play'de %50 İndirim. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
-    "reward": "%50 İndirim",
-    "minSpend": "Koşullarda Belirtilmiştir",
-    "date": "Güncel (31.12.2026)",
-    "color": "#EC4899",
-    "isFeatured": false,
-    "howToJoin": "Bankkart Mobil uygulamasından, bankkart.com.tr'den veya SMS ile katılım sağlayabilirsiniz.",
-    "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/e-ticaret/mastercard-logolu-bankkartinizla-google-playde-50-indirim",
-    "id": 26
   },
   {
     "bank": "Bankkart",
@@ -424,12 +408,12 @@
     "desc": "Trendyol'da 6 Taksit Son Gün 31.1.2027 Diğer Trendyol'da 6 Taksit. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
     "reward": "6 Taksit",
     "minSpend": "Koşullarda Belirtilmiştir",
-    "date": "Güncel (31.12.2026)",
+    "date": "Güncel (01.01.2027)",
     "color": "#EC4899",
     "isFeatured": false,
     "howToJoin": "Bankkart Mobil uygulamasından, bankkart.com.tr'den veya SMS ile katılım sağlayabilirsiniz.",
     "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/e-ticaret/trendyolda-6-taksit",
-    "id": 27
+    "id": 26
   },
   {
     "bank": "Bankkart",
@@ -440,12 +424,12 @@
     "desc": "Amazon'da 9 Taksit Son Gün 31.1.2027 Diğer Amazon'da 9'a Varan Taksit. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
     "reward": "9 Taksit",
     "minSpend": "Koşullarda Belirtilmiştir",
-    "date": "Güncel (31.12.2026)",
+    "date": "Güncel (01.01.2027)",
     "color": "#EC4899",
     "isFeatured": false,
     "howToJoin": "Bankkart Mobil uygulamasından, bankkart.com.tr'den veya SMS ile katılım sağlayabilirsiniz.",
     "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/e-ticaret/amazonda-9-taksit",
-    "id": 28
+    "id": 27
   },
   {
     "bank": "Bankkart",
@@ -456,27 +440,43 @@
     "desc": "N11'de 3 Taksit Son Gün 31.1.2027 Diğer N11'de 3 Taksit. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
     "reward": "3 Taksit",
     "minSpend": "Koşullarda Belirtilmiştir",
-    "date": "Güncel (31.12.2026)",
+    "date": "Güncel (01.01.2027)",
     "color": "#EC4899",
     "isFeatured": false,
     "howToJoin": "Bankkart Mobil uygulamasından, bankkart.com.tr'den veya SMS ile katılım sağlayabilirsiniz.",
     "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/e-ticaret/n11de-3-taksit",
-    "id": 29
+    "id": 28
   },
   {
     "bank": "Bankkart",
     "bankFullName": "Bankkart (Ziraat)",
     "category": "E-Ticaret",
     "brand": "Anlaşmalı E-Ticaret İşyerleri",
-    "title": "E-Ticaret Alışverişleriniz ile Toplam 1.000 TL Jest Lira Son 11 Saat Diğer E-ticaret Alışverişleriniz ile Toplam 1.",
-    "desc": "E-Ticaret Alışverişleriniz ile Toplam 1.000 TL Jest Lira Son 11 Saat Diğer E-ticaret Alışverişleriniz ile Toplam 1.000 TL Jest Lira. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
+    "title": "E-Ticaret Alışverişleriniz ile Toplam 1.000 TL Jest Lira Son Gün 31.1.2027 Diğer E-ticaret Alışverişleriniz ile Top",
+    "desc": "E-Ticaret Alışverişleriniz ile Toplam 1.000 TL Jest Lira Son Gün 31.1.2027 Diğer E-ticaret Alışverişleriniz ile Toplam 1.000 TL Jest Lira. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
     "reward": "1.000 TL Puan",
     "minSpend": "Koşullarda Belirtilmiştir",
-    "date": "Güncel (31.12.2026)",
+    "date": "Güncel (01.01.2027)",
     "color": "#EC4899",
     "isFeatured": false,
     "howToJoin": "Bankkart Mobil uygulamasından, bankkart.com.tr'den veya SMS ile katılım sağlayabilirsiniz.",
     "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/e-ticaret/e-ticaret-alisverisleriniz-ile-toplam-1000-tl-jest-lira",
+    "id": 29
+  },
+  {
+    "bank": "Bankkart",
+    "bankFullName": "Bankkart (Ziraat)",
+    "category": "Giyim",
+    "brand": "Pazarama & Zara",
+    "title": "Pazarama'da 400 TL Jest Lira Son Gün 15.1.2027 Diğer Pazarama'da 400 TL Jest Lira",
+    "desc": "Pazarama'da 400 TL Jest Lira Son Gün 15.1.2027 Diğer Pazarama'da 400 TL Jest Lira. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
+    "reward": "400 TL Puan",
+    "minSpend": "Koşullarda Belirtilmiştir",
+    "date": "Güncel (01.01.2027)",
+    "color": "#EC4899",
+    "isFeatured": true,
+    "howToJoin": "Bankkart Mobil uygulamasından, bankkart.com.tr'den veya SMS ile katılım sağlayabilirsiniz.",
+    "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/e-ticaret/pazaramada-400-tl-jest-lira",
     "id": 30
   },
   {
@@ -484,48 +484,16 @@
     "bankFullName": "Bankkart (Ziraat)",
     "category": "E-Ticaret",
     "brand": "Anlaşmalı E-Ticaret İşyerleri",
-    "title": "TROY Logolu Bankkart'la idefix'te 2.000 TL'ye Varan İndirim Son 11 Saat Diğer TROY logolu Bankkart'la idefix'te 2.0",
-    "desc": "TROY Logolu Bankkart'la idefix'te 2.000 TL'ye Varan İndirim Son 11 Saat Diğer TROY logolu Bankkart'la idefix'te 2.000 TL'ye Varan İndirim. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
-    "reward": "2.000 TL İndirim",
+    "title": "TKPAY'de Cüzdan Yüklemenize 1.250 TL Jest Lira ve 1.250 TL TK Para Son Gün 31.1.2027 Diğer TKPAY Cüzdan Yüklemenize",
+    "desc": "TKPAY'de Cüzdan Yüklemenize 1.250 TL Jest Lira ve 1.250 TL TK Para Son Gün 31.1.2027 Diğer TKPAY Cüzdan Yüklemenize 1.250 TL Jest Lira ve 1.250 TL TK Para. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
+    "reward": "1.250 TL Puan",
     "minSpend": "Koşullarda Belirtilmiştir",
-    "date": "Güncel (31.12.2026)",
+    "date": "Güncel (01.01.2027)",
     "color": "#EC4899",
     "isFeatured": false,
     "howToJoin": "Bankkart Mobil uygulamasından, bankkart.com.tr'den veya SMS ile katılım sağlayabilirsiniz.",
-    "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/e-ticaret/troy-logolu-bankkartla-idefixte-2000-tlye-varan-indirim",
+    "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/e-ticaret/tkpayde-cuzdan-yuklemenize-1250-tl-jest-lira-ve-1250-tl-tk-para",
     "id": 31
-  },
-  {
-    "bank": "Bankkart",
-    "bankFullName": "Bankkart (Ziraat)",
-    "category": "Giyim",
-    "brand": "Pazarama & Zara",
-    "title": "Pazarama'da 400 TL Jest Lira Son 11 Saat Diğer Pazarama'da 400 TL Jest Lira",
-    "desc": "Pazarama'da 400 TL Jest Lira Son 11 Saat Diğer Pazarama'da 400 TL Jest Lira. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
-    "reward": "400 TL Puan",
-    "minSpend": "Koşullarda Belirtilmiştir",
-    "date": "Güncel (31.12.2026)",
-    "color": "#EC4899",
-    "isFeatured": true,
-    "howToJoin": "Bankkart Mobil uygulamasından, bankkart.com.tr'den veya SMS ile katılım sağlayabilirsiniz.",
-    "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/e-ticaret/pazaramada-400-tl-jest-lira",
-    "id": 32
-  },
-  {
-    "bank": "Bankkart",
-    "bankFullName": "Bankkart (Ziraat)",
-    "category": "E-Ticaret",
-    "brand": "Anlaşmalı E-Ticaret İşyerleri",
-    "title": "TROY Logolu Bankkart'la Turkcell Pasaj'da 2.000 TL'ye Varan İndirim Son 11 Saat Diğer TROY logolu Bankkart'la Turkc",
-    "desc": "TROY Logolu Bankkart'la Turkcell Pasaj'da 2.000 TL'ye Varan İndirim Son 11 Saat Diğer TROY logolu Bankkart'la Turkcell Pasaj'da 2.000 TL'ye Varan İndirim. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
-    "reward": "2.000 TL İndirim",
-    "minSpend": "Koşullarda Belirtilmiştir",
-    "date": "Güncel (31.12.2026)",
-    "color": "#EC4899",
-    "isFeatured": false,
-    "howToJoin": "Bankkart Mobil uygulamasından, bankkart.com.tr'den veya SMS ile katılım sağlayabilirsiniz.",
-    "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/e-ticaret/troy-logolu-bankkartla-turkcell-pasajda-2000-tlye-varan-indirim",
-    "id": 33
   },
   {
     "bank": "Bankkart",
@@ -536,28 +504,12 @@
     "desc": "Mastercard Logolu Bankkart ile letgo üyelik paketlerinde %60 indirim Son Gün 18.2.2027 Diğer Mastercard Logolu Bankkart ile letgo üyelik paketlerinde %60 indirim. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
     "reward": "%60 Indirim",
     "minSpend": "Koşullarda Belirtilmiştir",
-    "date": "Güncel (31.12.2026)",
+    "date": "Güncel (01.01.2027)",
     "color": "#EC4899",
     "isFeatured": false,
     "howToJoin": "Bankkart Mobil uygulamasından, bankkart.com.tr'den veya SMS ile katılım sağlayabilirsiniz.",
     "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/e-ticaret/mastercard-logolu-bankkart-ile-letgo-uyelik-paketlerinde-60-indirim",
-    "id": 34
-  },
-  {
-    "bank": "Bankkart",
-    "bankFullName": "Bankkart (Ziraat)",
-    "category": "Giyim",
-    "brand": "Boyner",
-    "title": "Bankkart Prestij'inize Boyner'de 1.000 TL İndirim Son 11 Saat Giyim ve Aksesuar Bankkart Prestij'inize Boyner'de 1.",
-    "desc": "Bankkart Prestij'inize Boyner'de 1.000 TL İndirim Son 11 Saat Giyim ve Aksesuar Bankkart Prestij'inize Boyner'de 1.000 TL İndirim. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
-    "reward": "1.000 TL İndirim",
-    "minSpend": "Koşullarda Belirtilmiştir",
-    "date": "Güncel (31.12.2026)",
-    "color": "#EC4899",
-    "isFeatured": false,
-    "howToJoin": "Bankkart Mobil uygulamasından, bankkart.com.tr'den veya SMS ile katılım sağlayabilirsiniz.",
-    "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/giyim-ve-aksesuar/bankkart-prestijinize-boynerde-1000-tl-indirim",
-    "id": 35
+    "id": 32
   },
   {
     "bank": "Bankkart",
@@ -568,12 +520,12 @@
     "desc": "Beymen'de 4 Taksit Son Gün 31.1.2027 Giyim ve Aksesuar Beymen'de 4 Taksit. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
     "reward": "4 Taksit",
     "minSpend": "Koşullarda Belirtilmiştir",
-    "date": "Güncel (31.12.2026)",
+    "date": "Güncel (01.01.2027)",
     "color": "#EC4899",
     "isFeatured": false,
     "howToJoin": "Bankkart Mobil uygulamasından, bankkart.com.tr'den veya SMS ile katılım sağlayabilirsiniz.",
     "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/giyim-ve-aksesuar/beymende-4-taksit",
-    "id": 36
+    "id": 33
   },
   {
     "bank": "Bankkart",
@@ -584,28 +536,12 @@
     "desc": "Vakko'da 4 Taksit Son Gün 31.1.2027 Giyim ve Aksesuar Vakko'da 4 Taksit. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
     "reward": "4 Taksit",
     "minSpend": "Koşullarda Belirtilmiştir",
-    "date": "Güncel (31.12.2026)",
+    "date": "Güncel (01.01.2027)",
     "color": "#EC4899",
     "isFeatured": false,
     "howToJoin": "Bankkart Mobil uygulamasından, bankkart.com.tr'den veya SMS ile katılım sağlayabilirsiniz.",
     "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/giyim-ve-aksesuar/vakkoda-4-taksit",
-    "id": 37
-  },
-  {
-    "bank": "Bankkart",
-    "bankFullName": "Bankkart (Ziraat)",
-    "category": "Giyim",
-    "brand": "Anlaşmalı Giyim İşyerleri",
-    "title": "Beymen Club'da 4 Taksit Son 11 Saat Giyim ve Aksesuar Beymen Club'da 4 Taksit",
-    "desc": "Beymen Club'da 4 Taksit Son 11 Saat Giyim ve Aksesuar Beymen Club'da 4 Taksit. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
-    "reward": "4 Taksit",
-    "minSpend": "Koşullarda Belirtilmiştir",
-    "date": "Güncel (31.12.2026)",
-    "color": "#EC4899",
-    "isFeatured": false,
-    "howToJoin": "Bankkart Mobil uygulamasından, bankkart.com.tr'den veya SMS ile katılım sağlayabilirsiniz.",
-    "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/giyim-ve-aksesuar/beymen-clubda-4-taksit",
-    "id": 38
+    "id": 34
   },
   {
     "bank": "Bankkart",
@@ -616,12 +552,12 @@
     "desc": "Vakkorama'da 4 Taksit Son Gün 31.1.2027 Giyim ve Aksesuar Vakkorama'da 4 Taksit. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
     "reward": "4 Taksit",
     "minSpend": "Koşullarda Belirtilmiştir",
-    "date": "Güncel (31.12.2026)",
+    "date": "Güncel (01.01.2027)",
     "color": "#EC4899",
     "isFeatured": false,
     "howToJoin": "Bankkart Mobil uygulamasından, bankkart.com.tr'den veya SMS ile katılım sağlayabilirsiniz.",
     "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/giyim-ve-aksesuar/vakkoramada-4-taksit",
-    "id": 39
+    "id": 35
   },
   {
     "bank": "Bankkart",
@@ -632,12 +568,12 @@
     "desc": "İpekyol'da 4 Taksit Son Gün 31.1.2027 Giyim ve Aksesuar İpekyol'da 4 Taksit. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
     "reward": "4 Taksit",
     "minSpend": "Koşullarda Belirtilmiştir",
-    "date": "Güncel (31.12.2026)",
+    "date": "Güncel (01.01.2027)",
     "color": "#EC4899",
     "isFeatured": false,
     "howToJoin": "Bankkart Mobil uygulamasından, bankkart.com.tr'den veya SMS ile katılım sağlayabilirsiniz.",
     "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/giyim-ve-aksesuar/ipekyolda-4-taksit",
-    "id": 40
+    "id": 36
   },
   {
     "bank": "Bankkart",
@@ -648,12 +584,12 @@
     "desc": "Yargıcı'da 5 Taksit Son Gün 31.1.2027 Giyim ve Aksesuar Yargıcı'da 5 taksit. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
     "reward": "5 Taksit",
     "minSpend": "Koşullarda Belirtilmiştir",
-    "date": "Güncel (31.12.2026)",
+    "date": "Güncel (01.01.2027)",
     "color": "#EC4899",
     "isFeatured": false,
     "howToJoin": "Bankkart Mobil uygulamasından, bankkart.com.tr'den veya SMS ile katılım sağlayabilirsiniz.",
     "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/giyim-ve-aksesuar/yargicida-5-taksit",
-    "id": 41
+    "id": 37
   },
   {
     "bank": "Bankkart",
@@ -664,12 +600,12 @@
     "desc": "KİP'te 4 Taksit Son Gün 31.1.2027 Giyim ve Aksesuar KİP'te 4 Taksit. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
     "reward": "4 Taksit",
     "minSpend": "Koşullarda Belirtilmiştir",
-    "date": "Güncel (31.12.2026)",
+    "date": "Güncel (01.01.2027)",
     "color": "#EC4899",
     "isFeatured": false,
     "howToJoin": "Bankkart Mobil uygulamasından, bankkart.com.tr'den veya SMS ile katılım sağlayabilirsiniz.",
     "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/giyim-ve-aksesuar/kipte-4-taksit",
-    "id": 42
+    "id": 38
   },
   {
     "bank": "Bankkart",
@@ -680,12 +616,12 @@
     "desc": "Ramsey'de 4 Taksit Son Gün 31.1.2027 Giyim ve Aksesuar Ramsey'de 4 Taksit. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
     "reward": "4 Taksit",
     "minSpend": "Koşullarda Belirtilmiştir",
-    "date": "Güncel (31.12.2026)",
+    "date": "Güncel (01.01.2027)",
     "color": "#EC4899",
     "isFeatured": false,
     "howToJoin": "Bankkart Mobil uygulamasından, bankkart.com.tr'den veya SMS ile katılım sağlayabilirsiniz.",
     "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/giyim-ve-aksesuar/ramseyde-4-taksit",
-    "id": 43
+    "id": 39
   },
   {
     "bank": "Bankkart",
@@ -696,28 +632,12 @@
     "desc": "Cacharel'de 5 Taksit Son Gün 31.1.2027 Giyim ve Aksesuar Cacharel'de 5 taksit. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
     "reward": "5 Taksit",
     "minSpend": "Koşullarda Belirtilmiştir",
-    "date": "Güncel (31.12.2026)",
+    "date": "Güncel (01.01.2027)",
     "color": "#EC4899",
     "isFeatured": false,
     "howToJoin": "Bankkart Mobil uygulamasından, bankkart.com.tr'den veya SMS ile katılım sağlayabilirsiniz.",
     "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/giyim-ve-aksesuar/cacharelde-5-taksit",
-    "id": 44
-  },
-  {
-    "bank": "Bankkart",
-    "bankFullName": "Bankkart (Ziraat)",
-    "category": "Giyim",
-    "brand": "Anlaşmalı Giyim İşyerleri",
-    "title": "Cacharel'de 5 Taksit",
-    "desc": "Cacharel'de 5 Taksit. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
-    "reward": "5 Taksit",
-    "minSpend": "Koşullarda Belirtilmiştir",
-    "date": "Güncel (31.12.2026)",
-    "color": "#EC4899",
-    "isFeatured": false,
-    "howToJoin": "Bankkart Mobil uygulamasından, bankkart.com.tr'den veya SMS ile katılım sağlayabilirsiniz.",
-    "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/giyim-ve-aksesuar/cacharelde-5-taksit",
-    "id": 45
+    "id": 40
   },
   {
     "bank": "Bankkart",
@@ -728,12 +648,12 @@
     "desc": "Pierre Cardin'de 5 Taksit Son Gün 31.1.2027 Giyim ve Aksesuar Pierre Cardin'de 5 Taksit. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
     "reward": "5 Taksit",
     "minSpend": "Koşullarda Belirtilmiştir",
-    "date": "Güncel (31.12.2026)",
+    "date": "Güncel (01.01.2027)",
     "color": "#EC4899",
     "isFeatured": false,
     "howToJoin": "Bankkart Mobil uygulamasından, bankkart.com.tr'den veya SMS ile katılım sağlayabilirsiniz.",
     "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/giyim-ve-aksesuar/pierre-cardinde-5-taksit",
-    "id": 46
+    "id": 41
   },
   {
     "bank": "Bankkart",
@@ -744,12 +664,12 @@
     "desc": "Pierre Cardin'de 5 Taksit. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
     "reward": "5 Taksit",
     "minSpend": "Koşullarda Belirtilmiştir",
-    "date": "Güncel (31.12.2026)",
+    "date": "Güncel (01.01.2027)",
     "color": "#EC4899",
     "isFeatured": false,
     "howToJoin": "Bankkart Mobil uygulamasından, bankkart.com.tr'den veya SMS ile katılım sağlayabilirsiniz.",
     "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/giyim-ve-aksesuar/pierre-cardinde-5-taksit",
-    "id": 47
+    "id": 42
   },
   {
     "bank": "Bankkart",
@@ -760,12 +680,12 @@
     "desc": "W Collection'da 4 Taksit Son Gün 31.1.2027 Giyim ve Aksesuar W Collection'da 4 Taksit. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
     "reward": "4 Taksit",
     "minSpend": "Koşullarda Belirtilmiştir",
-    "date": "Güncel (31.12.2026)",
+    "date": "Güncel (01.01.2027)",
     "color": "#EC4899",
     "isFeatured": false,
     "howToJoin": "Bankkart Mobil uygulamasından, bankkart.com.tr'den veya SMS ile katılım sağlayabilirsiniz.",
     "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/giyim-ve-aksesuar/w-collectionda-4-taksit",
-    "id": 48
+    "id": 43
   },
   {
     "bank": "Bankkart",
@@ -776,12 +696,12 @@
     "desc": "W Collection'da 4 Taksit. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
     "reward": "4 Taksit",
     "minSpend": "Koşullarda Belirtilmiştir",
-    "date": "Güncel (31.12.2026)",
+    "date": "Güncel (01.01.2027)",
     "color": "#EC4899",
     "isFeatured": false,
     "howToJoin": "Bankkart Mobil uygulamasından, bankkart.com.tr'den veya SMS ile katılım sağlayabilirsiniz.",
     "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/giyim-ve-aksesuar/w-collectionda-4-taksit",
-    "id": 49
+    "id": 44
   },
   {
     "bank": "Bankkart",
@@ -792,12 +712,12 @@
     "desc": "U.S. POLO ASSN.'de 5 Taksit Son Gün 31.1.2027 Giyim ve Aksesuar U.S. POLO ASSN.'de 5 Taksit. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
     "reward": "5 Taksit",
     "minSpend": "Koşullarda Belirtilmiştir",
-    "date": "Güncel (31.12.2026)",
+    "date": "Güncel (01.01.2027)",
     "color": "#EC4899",
     "isFeatured": false,
     "howToJoin": "Bankkart Mobil uygulamasından, bankkart.com.tr'den veya SMS ile katılım sağlayabilirsiniz.",
     "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/giyim-ve-aksesuar/us-polo-assnde-5-taksit",
-    "id": 50
+    "id": 45
   },
   {
     "bank": "Bankkart",
@@ -808,12 +728,12 @@
     "desc": "U.S. POLO ASSN.'de 5 Taksit. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
     "reward": "5 Taksit",
     "minSpend": "Koşullarda Belirtilmiştir",
-    "date": "Güncel (31.12.2026)",
+    "date": "Güncel (01.01.2027)",
     "color": "#EC4899",
     "isFeatured": false,
     "howToJoin": "Bankkart Mobil uygulamasından, bankkart.com.tr'den veya SMS ile katılım sağlayabilirsiniz.",
     "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/giyim-ve-aksesuar/us-polo-assnde-5-taksit",
-    "id": 51
+    "id": 46
   },
   {
     "bank": "Bankkart",
@@ -824,12 +744,12 @@
     "desc": "Machka'da 4 Taksit Son Gün 31.1.2027 Giyim ve Aksesuar Machka'da 4 Taksit. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
     "reward": "4 Taksit",
     "minSpend": "Koşullarda Belirtilmiştir",
-    "date": "Güncel (31.12.2026)",
+    "date": "Güncel (01.01.2027)",
     "color": "#EC4899",
     "isFeatured": false,
     "howToJoin": "Bankkart Mobil uygulamasından, bankkart.com.tr'den veya SMS ile katılım sağlayabilirsiniz.",
     "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/giyim-ve-aksesuar/machkada-4-taksit",
-    "id": 52
+    "id": 47
   },
   {
     "bank": "Bankkart",
@@ -840,12 +760,12 @@
     "desc": "Nocturne'de 4 Taksit Son Gün 31.1.2027 Giyim ve Aksesuar Nocturne'de 4 Taksit. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
     "reward": "4 Taksit",
     "minSpend": "Koşullarda Belirtilmiştir",
-    "date": "Güncel (31.12.2026)",
+    "date": "Güncel (01.01.2027)",
     "color": "#EC4899",
     "isFeatured": false,
     "howToJoin": "Bankkart Mobil uygulamasından, bankkart.com.tr'den veya SMS ile katılım sağlayabilirsiniz.",
     "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/giyim-ve-aksesuar/nocturnede-4-taksit",
-    "id": 53
+    "id": 48
   },
   {
     "bank": "Bankkart",
@@ -856,12 +776,12 @@
     "desc": "Nocturne'de 4 Taksit. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
     "reward": "4 Taksit",
     "minSpend": "Koşullarda Belirtilmiştir",
-    "date": "Güncel (31.12.2026)",
+    "date": "Güncel (01.01.2027)",
     "color": "#EC4899",
     "isFeatured": false,
     "howToJoin": "Bankkart Mobil uygulamasından, bankkart.com.tr'den veya SMS ile katılım sağlayabilirsiniz.",
     "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/giyim-ve-aksesuar/nocturnede-4-taksit",
-    "id": 54
+    "id": 49
   },
   {
     "bank": "Bankkart",
@@ -872,12 +792,12 @@
     "desc": "Twist'te 4 Taksit Son Gün 31.1.2027 Giyim ve Aksesuar Twist'te yapacağınız alışverişlerinizde 4 taksit fırsatı!. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
     "reward": "4 Taksit",
     "minSpend": "Koşullarda Belirtilmiştir",
-    "date": "Güncel (31.12.2026)",
+    "date": "Güncel (01.01.2027)",
     "color": "#EC4899",
     "isFeatured": false,
     "howToJoin": "Bankkart Mobil uygulamasından, bankkart.com.tr'den veya SMS ile katılım sağlayabilirsiniz.",
     "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/giyim-ve-aksesuar/twistte-4-taksit",
-    "id": 55
+    "id": 50
   },
   {
     "bank": "Bankkart",
@@ -888,12 +808,44 @@
     "desc": "Twist'te yapacağınız alışverişlerinizde 4 taksit fırsatı!. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
     "reward": "4 Taksit",
     "minSpend": "Koşullarda Belirtilmiştir",
-    "date": "Güncel (31.12.2026)",
+    "date": "Güncel (01.01.2027)",
     "color": "#EC4899",
     "isFeatured": false,
     "howToJoin": "Bankkart Mobil uygulamasından, bankkart.com.tr'den veya SMS ile katılım sağlayabilirsiniz.",
     "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/giyim-ve-aksesuar/twistte-4-taksit",
-    "id": 56
+    "id": 51
+  },
+  {
+    "bank": "Bankkart",
+    "bankFullName": "Bankkart (Ziraat)",
+    "category": "Giyim",
+    "brand": "Mavi",
+    "title": "Mavi'de 4 Taksit Son Gün 31.1.2027 Giyim ve Aksesuar Mavi'de 4 Taksit",
+    "desc": "Mavi'de 4 Taksit Son Gün 31.1.2027 Giyim ve Aksesuar Mavi'de 4 Taksit. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
+    "reward": "4 Taksit",
+    "minSpend": "Koşullarda Belirtilmiştir",
+    "date": "Güncel (01.01.2027)",
+    "color": "#EC4899",
+    "isFeatured": false,
+    "howToJoin": "Bankkart Mobil uygulamasından, bankkart.com.tr'den veya SMS ile katılım sağlayabilirsiniz.",
+    "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/giyim-ve-aksesuar/mavide-4-taksit",
+    "id": 52
+  },
+  {
+    "bank": "Bankkart",
+    "bankFullName": "Bankkart (Ziraat)",
+    "category": "Giyim",
+    "brand": "Anlaşmalı Giyim İşyerleri",
+    "title": "Dagi'de 2 Taksit Son Gün 31.1.2027 Giyim ve Aksesuar Dagi'de 2 Taksit",
+    "desc": "Dagi'de 2 Taksit Son Gün 31.1.2027 Giyim ve Aksesuar Dagi'de 2 Taksit. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
+    "reward": "2 Taksit",
+    "minSpend": "Koşullarda Belirtilmiştir",
+    "date": "Güncel (01.01.2027)",
+    "color": "#EC4899",
+    "isFeatured": false,
+    "howToJoin": "Bankkart Mobil uygulamasından, bankkart.com.tr'den veya SMS ile katılım sağlayabilirsiniz.",
+    "sourceUrl": "https://www.bankkart.com.tr/kampanyalar/giyim-ve-aksesuar/dagide-2-taksit",
+    "id": 53
   },
   {
     "bank": "World",
@@ -904,11 +856,11 @@
     "desc": "Ödül Tipi Seçiniz Worldpuan Taksit İndirim Ödül Tipi Seçiniz Ara. Katılım koşulları için resmi banka sayfasını inceleyebilirsiniz.",
     "reward": "Özel Fırsat",
     "minSpend": "Koşullarda Belirtilmiştir",
-    "date": "Güncel (31.12.2026)",
+    "date": "Güncel (01.01.2027)",
     "color": "#6366F1",
     "isFeatured": false,
     "howToJoin": "World Mobil uygulaması üzerinden 'Hemen Katıl' butonuna basarak aktif edebilirsiniz.",
     "sourceUrl": "javascript:;",
-    "id": 57
+    "id": 54
   }
 ]
